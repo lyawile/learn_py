@@ -50,3 +50,5 @@ print(my_dog)
 # print(f"My dog's name is {my_dog.name} and he is {my_dog.age} years old.")
 # print(type(my_dog))
 # print(isinstance(my_dog, Dog))
+
+
